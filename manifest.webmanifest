@@ -1,8 +1,8 @@
 {
   "id": "/capo-auditorias-candidata/",
-  "name": "CAPO Auditorías 2.0 · Aceptación",
-  "short_name": "CAPO 2.0",
-  "description": "Candidata multiusuario de aceptación. Sincronización con CAPO y datos sintéticos de prueba.",
+  "name": "CAPO Auditorías",
+  "short_name": "CAPO Auditorías",
+  "description": "Gestión de auditorías, controles e informes.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
