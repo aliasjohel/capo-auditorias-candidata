@@ -1,3 +1,3 @@
-# CAPO Auditorías 2.0 · Candidata
+# CAPO Auditorías
 
-Versión de aceptación, no definitiva. Acceso privado con cuentas autorizadas; utilizar solo datos sintéticos. Sin servicio SMTP configurado.
+Aplicación empresarial publicada en https://aliasjohel.github.io/capo-auditorias-candidata/ . Acceso mediante cuentas autorizadas. No incorporar datos ficticios en producción. Versión interna 2.0.0-rc.15; identidad de instalación conservada.
